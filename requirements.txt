@@ -1,0 +1,14 @@
+# Install airflow FIRST with its constraint file (avoids google-re2 build failure):
+#   pip install "apache-airflow==2.9.3" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.9.3/constraints-3.8.txt"
+#
+# Then install the rest:
+#   pip install -r requirements.txt
+
+duckdb
+pandas
+lightfm
+numpy
+scipy
+scikit-learn
+pyarrow
+faker
