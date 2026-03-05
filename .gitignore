@@ -1,0 +1,62 @@
+# Data
+data/raw/*.parquet
+data/processed/*.parquet
+data/processed/stride.duckdb
+
+# Model artifacts
+models/artifacts/
+*.pickle
+*.pkl
+*.json
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Airflow
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# Notebooks output (optional — remove if you want to commit outputs)
+# notebooks/*.ipynb
+
+# Environment / secrets
+.env
+.env.*
+secrets.json
+credentials.json
+
+# Coverage and test output
+.coverage
+htmlcov/
+.pytest_cache/
+junit.xml
+
+# MyPy
+.mypy_cache/
